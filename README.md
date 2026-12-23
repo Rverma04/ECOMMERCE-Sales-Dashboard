@@ -11,19 +11,27 @@ An interactive Power BI dashboard to track and analyze online sales data, helpin
 - DAX (KPI measures)
 - CSV data sources (`Item details.csv`, `Order Details.csv`)
 
-## Key Features / KPIs
+📈 Key Insights
 
-- Total orders tracked: **14,000+**
-- Total quantity sold: **15,900+ units**
-- Total revenue tracked: **₹4,00,000+**
-- Category-wise sales analysis (leading category: Clothing, 31.5% of sales)
-- State-wise revenue analysis (top state: Maharashtra)
-- Payment mode analysis (COD and UPI are the most used)
-- Monthly sales trends (peak month: July)
-- Customer segment analysis (B2C is the dominant segment)
-- Interactive filters, slicers, and drill-down parameters for deeper analysis
+✅ Sum of Amount: 438K
 
-> KPI values are taken from the analysis documented in the `Insights` file in this repository.
+✅ Sum of Quantity: 5615
+
+✅ Sum of Profit: 37K
+
+✅ Sum of AOV: 121K
+
+✅ Quantity by Category: Clothing 63%, Electronics 21%, Furniture 17%
+
+✅ Quantity by Payment Mode: COD 44%, UPI 21%, Debit Card 13%, Credit Card 12%, EMI 10%
+
+✅ Top States: Maharashtra, Madhya Pradesh, Uttar Pradesh, Delhi
+
+✅ Top Profit Month: November
+
+✅ Top Sub-Category by Profit: Printers
+
+Interactive filters, slicers, and drill-down parameters allow deeper analysis.
 
 ## Repository Contents
 
@@ -36,7 +44,7 @@ An interactive Power BI dashboard to track and analyze online sales data, helpin
 
 1. Download or clone this repository.
 2. Open `Dashboard.pbix` in Power BI Desktop.
-3. Use the slicers, filters, and drill-downs to explore sales by category, state, payment mode, customer segment, and month.
+3. Use the slicers, filters, and drill-downs to explore sales by category, state, payment mode, customer, and month.
 4. Read the `Insights` file for a summary of the key findings.
 
 ## Skills Demonstrated
@@ -50,6 +58,5 @@ An interactive Power BI dashboard to track and analyze online sales data, helpin
 ## Author
 
 **Rahul Verma**
-
 - LinkedIn: https://www.linkedin.com/in/rv-oa3514227/
 - Email: rahul.nkg1@gmail.com
